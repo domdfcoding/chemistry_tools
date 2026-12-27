@@ -172,7 +172,7 @@ GROUPS: Dict[str, str] = {
 		"Hyp": "C5H7NO2",
 		"Hypp": "C5H6NO2",
 		"Ile": "C6H11NO",
-		"Ivdde": "C14H21O2",
+		"Ivdde": "C13H19O2",
 		"Leu": "C6H11NO",
 		"Lys": "C6H12N2O",
 		"Lysp": "C6H11N2O",
